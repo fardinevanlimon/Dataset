@@ -1,0 +1,19 @@
+Food_Item,Subregion,Region,Year,Count,Rate,Homeside_People_Count,Vendor_Experience
+Fuchka,Old Dhaka,Asia,2017,500,30,150,5
+Chotpoti,Dhanmondi,Asia,2017,450,40,120,4
+Jhalmuri,Gulshan,Asia,2017,300,50,80,6
+Samosa,Old Dhaka,Asia,2018,550,10,160,5
+Singara,Dhanmondi,Asia,2018,480,10,130,4
+Fuchka,Gulshan,Asia,2018,320,35,90,7
+Chotpoti,Old Dhaka,Asia,2019,600,35,180,6
+Jhalmuri,Dhanmondi,Asia,2019,500,20,140,5
+Samosa,Gulshan,Asia,2019,350,12,100,8
+Singara,Old Dhaka,Asia,2020,650,12,200,7
+Fuchka,Dhanmondi,Asia,2020,520,40,150,6
+Chotpoti,Gulshan,Asia,2020,380,55,110,
+Jhalmuri,Old Dhaka,Asia,2021,700,40,220,8
+Samosa,Dhanmondi,Asia,2021,550,15,160,7
+Singara,Gulshan,Asia,2021,400,15,120,8
+Fuchka,Old Dhaka,Asia,2022,750,45,250,
+Chotpoti,Dhanmondi,Asia,2022,600,50,180,9
+Velpuri,Gulshan,Asia,2022,420,25,110,7
